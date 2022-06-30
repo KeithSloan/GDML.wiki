@@ -16,7 +16,7 @@ Suggested workflows either :-
        * Matrix
        * Opticalsurface
 
-## With at least one Opticalsurface definition one can then set surfaces accordingly.
+### With at least one opticalsurface definition one can then set surfaces accordingly.
 
 ### SkinSurface
 
