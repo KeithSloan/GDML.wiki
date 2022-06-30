@@ -38,7 +38,7 @@ with the current Optical definitions this can then be imported in a new GDML str
 
 ### Setting surfaces when creating GDML objects using FreeCAD sketches.
 
-If want to set optical properties for GDML objects created using FreeCAD sketches then it is suggested that you
+If you want to set optical properties for GDML objects created using FreeCAD sketches then it is suggested that you
 
 * Export the GDML file with the objects created using Sketches.
 * Import the exported GDML file, this expands the booleans that were used to create the GDML object from a sketch.
