@@ -36,3 +36,11 @@ The clicking on the Set_BorderSurface icon
 If you select the **Optical** Group then File | Export and the filetype as xml then this will create an XML
 with the current Optical definitions this can then be imported in a new GDML structure.
 
+### Setting surfaces when creating GDML objects using FreeCAD sketches.
+
+If want to set optical properties for GDML objects created using FreeCAD sketches then it is suggested that you
+
+* Export the GDML file with the objects created using Sketches.
+* Import the exported GDML file, this expands the booleans that were used to create the GDML object from a sketch.
+* You should then be able to set GDML opticalsurface properties on the expanded volumes.
+
