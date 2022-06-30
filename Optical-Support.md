@@ -34,7 +34,7 @@ The clicking on the Set_BorderSurface icon
 ### Basic Optical definitions from an existing GDML file.
 
 If you select the **Optical** Group then File | Export and select the filetype as xml then this will create an XML
-with the current Optical definitions this can then be imported in a new GDML structure.
+with the current Optical definitions, this can then be imported in a new GDML structure.
 
 ### Setting surfaces when creating GDML objects using FreeCAD sketches.
 
