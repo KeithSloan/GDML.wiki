@@ -137,7 +137,6 @@ The **GDML Workbench** provides a number of facilities to
     * Tetrahedron (This does not directly translate to GDML, but to a GDML Assembly of GDML Tetra)
 
 ### Part Objects directly exportable to GDML
-(_Note some of these are currently only supported in the Beta2 branch_)
 #### Extruded Sketches
 
 Shapes created by the **Sketch Workbench** and extruded via the **Part** Extrude command can be exported to GDML. The exrusion must be added to a Part under the worldVol tree. Currently extrusion exports have the following limitations: (1) only extrusions along the z-axis are supported (i.e., the sketches must be in the x-y plane). Note that this does not pose a real limitation, since the extrusion object itself can be rotated or translated to any desired orientation or location. (2) Arcs/elliptical whose chords are crossed by lines (or other arcs) cannot currently be processed. Arcs/lines that are completely inside or outside other arcs, are supported, though. Examples of Extruded sketches are in [Extruded sketches examples](https://github.com/KeithSloan/GDML/wiki/Extrude--:-Examples-of-Extruded-sketches)
@@ -146,11 +145,15 @@ Technical Notes: extrusions are exported as a sequence of booleans of intrinsic 
 
 Tests comparing the performance of geant simulations with extuded sketches vs their tesselated versions have shown the extrusions to be 2-5 times faster than their tessellations.
 
+**Please note** that files with exported sketches will import into Geant4 but will not correctly re-import to FreeCAD
+
 #### Revolved Sketches
 
 Shapes created by the **Sketch Workbench** and revolved via the **Part** Revolve command can be exported to GDML. The revolution must be added to a Part under the worldVol tree. Currently revolution exports have the following limitations: (1) only revolutions around the z-axis are supported and (2) the sketches **must** be in the x-z plane. Note that this does not pose a real limitation, since the revolved object itself can be rotated or translated to any desired orientation or location. Examples of revolved sketches are in [Revolved sketches examples](https://github.com/KeithSloan/GDML/wiki/Revolved-:-Examples-of-Revolved-sketches)
 
 Technical Note: All curves in a revolved sketch, except circles, are discretized and exproted as <polycone's. Circles are exported as a torus. Booleans of these are used to fully construct the revolved sketch. The smoothness of the discretization can be changed as described above, under **Extruded Sketches**.
+
+**Please note** that files with exported revolved sketches will import into Geant4 but will not correctly re-import to FreeCAD
 
 #### Arrays of Objects
 
