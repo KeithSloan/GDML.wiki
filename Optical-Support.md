@@ -29,7 +29,16 @@ Suggested workflows either :-
     * A single surface ( Opticals | Surfaces |  `<surface>`)
     * Two Volumes (FreeCAD Parts)
 
-The clicking on the Set_BorderSurface icon
+Then clicking on the Set_BorderSurface icon. There may well be a delay whilst a check for a common face is performed.
+If no common face is found then a warning is issued with an option to over ride the result of the check.
+
+BorderSurface objects now have a boolean property CheckCommonFaces that determines if a common face check is performed on export.
+The property can be changed in the Objects Property Window.
+If no common faces is found with the option set a message that no common face was found will be in the Report View.
+
+If the Parts involved in the Border Surface are in a GDML Assembly then Geant4 will generate the physical volume names.
+On export the workbench also creates the physical volume names so that the file will successfully import in Geant4.
+The implication of the generated physical volume names is that the file cannot then be successfully re-imported into FreeCAD. 
 
 ### Basic Optical definitions from an existing GDML file.
 
