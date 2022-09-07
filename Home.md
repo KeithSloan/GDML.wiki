@@ -145,7 +145,7 @@ Technical Notes: extrusions are exported as a sequence of booleans of intrinsic 
 
 Tests comparing the performance of geant simulations with extuded sketches vs their tesselated versions have shown the extrusions to be 2-5 times faster than their tessellations.
 
-**Please note** that files with exported sketches will import into Geant4 but will not correctly re-import to FreeCAD
+**Please note** that reimporting an exported GDML will expose the constructed booleans so not look the same as the FreeCAD that was exported.
 
 #### Revolved Sketches
 
@@ -153,7 +153,7 @@ Shapes created by the **Sketch Workbench** and revolved via the **Part** Revolve
 
 Technical Note: All curves in a revolved sketch, except circles, are discretized and exproted as <polycone's. Circles are exported as a torus. Booleans of these are used to fully construct the revolved sketch. The smoothness of the discretization can be changed as described above, under **Extruded Sketches**.
 
-**Please note** that files with exported revolved sketches will import into Geant4 but will not correctly re-import to FreeCAD
+**Please note** that reimporting an exported GDML will expose the constructed booleans so not look the same as the FreeCAD that was exported.
 
 #### Arrays of Objects
 
