@@ -157,9 +157,17 @@ Technical Note: All curves in a revolved sketch, except circles, are discretized
 
 #### Arrays of Objects
 
-Arrays of objects, constructed under the Draft Array command, or the GDML Array command can be exported as GDML objects. The arrays must be of currently supported objects (GDML, or Part objects, such as extrusions, or revolutions). Arrays of arrays can also be exported. Currently the following types of arrays are supported:
+Arrays of objects, constructed under the Draft Array command, or the
+GDML Array command can be exported as GDML objects. The arrays must be
+of currently supported objects (GDML, or Part objects, such as
+extrusions, or revolutions). Arrays of arrays can also be
+exported. Currently the following types of arrays are supported:
+
 * Ortho(gonal) arrays
 * Polar arrays
+* Path arrays
+* Point arrays
+
 In the future other types of arrays will be supported.
 
 The Array object must be added to a Part under the WorldVolume tree.
@@ -171,7 +179,39 @@ A mirror of a GDML exportable object (including extrusions, revolutions, arrays)
 
 #### Scaled Objects
 
-A scaled copy of an exportable object can be exported. The scaling of GDML solids (as opposed to Part shapes, that are **not** GDML Solids), can be scaled using the Scale Command icon provided with in the **GDML Workbench**. This command adds a scale property to each of the selected solids; no additional objects are created. In contrast, the Draft scaling operation creates a separate object (must be a clone) that carries the scaling information, while the original object remains in the tree. To export the scaled object, the clone must be added to a Part that is under the WorldVolume tree, while the original object must be **outside** tha tree (but not deleted, as the clone refers to it). If multiple objects are selected and scaled using the Draft scale operation, all those objects become part of the clone and are exported as GDML multiUnion, and hence will have one and the same material. That material is best assigned to the clone object, but, as in the case of other composite objects, if a material is not provided, the sub-objects will be searched recursively until one is found with a material property, then that material is assigned to the multiUnion. Otherwise a default material (currently G4_STAINLESS-STEEL) will be assigned. A peculiarity of the Draft scale operation is that its placement (rotation and position) are copied from the scaled object, in the case of scaling a single object, and set to the identiy placement in the case of scaling several objects. In either case, the placement property of the clone is its onw and separate from the of the scaled object. Subsequent changes to the placement of the scaled object **do not** affect the placement of the clone. However, because the GDML Workbench makes use of the original object's placement, changes to those **after** a scaling operation is performed **will** affect the exported model, but not the FreeCAD one. **Therefore, changing the placement of the original object should not be done after scaling**. If it is desired the change the location of the scaled object (the clone), change **that** placement (not the original), or else delete the clone, move the original and scale again.
+A scaled copy of an exportable object can be exported. The scaling of
+GDML solids (as opposed to Part shapes, that are **not** GDML Solids),
+can be scaled using the Scale Command icon provided with in the **GDML
+Workbench**. This command adds a scale property to each of the
+selected solids; no additional objects are created. In contrast, the
+Draft scaling operation creates a separate object (must be a clone)
+that carries the scaling information, while the original object
+remains in the tree. To export the scaled object, the clone must be
+added to a Part that is under the WorldVolume tree, while the original
+object must be **outside** tha tree (but not deleted, as the clone
+refers to it). If multiple objects are selected and scaled using the
+Draft scale operation, all those objects become part of the clone and
+are exported as GDML multiUnion, and hence will have one and the same
+material. That material is best assigned to the clone object, but, as
+in the case of other composite objects, if a material is not provided,
+the sub-objects will be searched recursively until one is found with a
+material property, then that material is assigned to the
+multiUnion. Otherwise a default material (currently
+G4_STAINLESS-STEEL) will be assigned. A peculiarity of the Draft scale
+operation is that its placement (rotation and position) are copied
+from the scaled object, in the case of scaling a single object, and
+set to the identiy placement in the case of scaling several
+objects. In either case, the placement property of the clone is its
+onw and separate from the of the scaled object. Subsequent changes to
+the placement of the scaled object **do not** affect the placement of
+the clone. However, because the GDML Workbench makes use of the
+original object's placement, changes to those **after** a scaling
+operation is performed **will** affect the exported model, but not the
+FreeCAD one. **Therefore, changing the placement of the original
+object should not be done after scaling**. If it is desired the change
+the location of the scaled object (the clone), change **that**
+placement (not the original), or else delete the clone, move the
+original and scale again.
 
  
 ### Exporting GDML files
