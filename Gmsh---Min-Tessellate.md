@@ -17,5 +17,5 @@ A more complex object
 
 ![Image 24-11-2022 at 18 03](https://user-images.githubusercontent.com/2291247/205700015-c89a517f-cbc0-4082-b2ef-c4d3a746d73f.jpg)
 
-The end result is simpler than if all triangular facets.
+The end result is simpler than an all triangular facets Tessellation.
 
