@@ -1,4 +1,4 @@
-Extrusion of Sketches created with FreeCAD toSketch workbench from a STEP file
+Extrusion of Sketches created with FreeCAD [toSketch Workbench](https://github.com/KeithSloan/toSketch)from a STEP file
 
 ## Downloadable
 ### FreeCAD files
