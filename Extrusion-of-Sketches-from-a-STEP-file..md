@@ -17,4 +17,4 @@ Extrusion of Sketches created with FreeCAD [toSketch Workbench](https://github.c
 
 [Download zip of GDML files](https://github.com/KeithSloan/GDML/wiki/wiki_files/ExtrusionSketchesFromSTEP/Extruded-Sketches-WorldVol.zip "download")
 
-### Screen shots of GDML files loaded into GDML
+## Screen shots of GDML files loaded into GDML
