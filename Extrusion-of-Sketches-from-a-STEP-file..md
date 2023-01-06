@@ -1,4 +1,4 @@
-Extrusion of Sketches created with toSketch from a STEP file
+Extrusion of Sketches created with FreeCAD toSketch workbench from a STEP file
 
 ## Downloadable
 ### FreeCAD files
