@@ -1,6 +1,6 @@
 Extrusion of Sketches created with toSketch from a STEP file
 
-### FreeCAD files
+### Downloadable FreeCAD files
 * [Test-Top-Extruded-Sketches](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Test-Top-Extruded-Sketches.FCStd "download")
 * [Test-Middle-Extruded-Sketches](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Test-Middle-Extruded-Sketches.FCStd "download")
 * [Test-Bottom-Extruded-Sketches](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Test-Bottom-Extruded-Sketches.FCStd "download")
