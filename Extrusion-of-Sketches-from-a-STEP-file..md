@@ -1,4 +1,4 @@
-Extrusion of Sketches created with toSketch from a STEP file
+Extrusion of Sketches created with FreeCAD [toSketch Workbench](https://github.com/KeithSloan/toSketch) from a STEP file
 
 ## Downloadable
 ### FreeCAD files
@@ -7,13 +7,14 @@ Extrusion of Sketches created with toSketch from a STEP file
 * [Test-Bottom-Extruded-Sketches](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Test-Bottom-Extruded-Sketches.FCStd "download")
 * [Test-Fuse-Extruded-Sketches](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Test-Fuse-Extruded-Sketches.FCStd "download")
 
-[Download zip of above files](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Extruded-Sketches.zip "download")
+[Download zip of above FreeCAD files](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Extruded-Sketches.zip "download")
 
 ### Exported GDML files
-* [Test-Top-Extruded-Sketches](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Test-Top-Extruded-Sketches-worldVOL.gdml "download")
+
+* Test-Top-Extruded-Sketches
 * Test-Middle-Extruded-Sketches
 * Test-Bottom-Extruded-Sketches
 
-[Download zip of above files](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Extruded-Sketches-WorldVol.zip "download")
+[Download zip of GDML files](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Extruded-Sketches-WorldVol.zip "download")
 
 ### Screen shots of GDML files loaded into GDML
