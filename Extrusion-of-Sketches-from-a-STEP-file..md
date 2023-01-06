@@ -6,7 +6,7 @@ Extrusion of Sketches created with toSketch from a STEP file
 * Test-Bottom-Extruded-Sketches
 * Test-Fuse-Extruded-Sketches
 
-[Download zip](https://github.com/KeithSloan/GDML/wikiFiles/Extruded-Sketches.zip)
+[Download zip](https://github.com/KeithSloan/GDML/wikiFiles/Extruded-Sketches.zip "download")
 
 ### Exported GDML files
 *
