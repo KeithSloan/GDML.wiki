@@ -14,6 +14,6 @@ Extrusion of Sketches created with toSketch from a STEP file
 * Test-Middle-Extruded-Sketches
 * Test-Bottom-Extruded-Sketches
 
-[Download zip of above files](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Extruded-Sketches-WorldVol.zip "download")
+[Download zip of GDML files](https://github.com/KeithSloan/GDML/wiki/wikiFiles/ExtrusionSketchesFromSTEP/Extruded-Sketches-WorldVol.zip "download")
 
 ### Screen shots of GDML files loaded into GDML
