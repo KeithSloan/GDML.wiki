@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='ASCII'?>
+<gdml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://service-spi.web.cern.ch/service-spi/app/releases/GDML/schema/gdml.xsd">
+  <define>
+    <constant name="HALFPI" value="pi/2."/>
+    <constant name="PI" value="1.*pi"/>
+    <constant name="TWOPI" value="2.*pi"/>
+    <position name="Bottom0011_pos" unit="mm" x="-5.0000000000000036" y="-11.999999999999995" z="-0.09999999999999964"/>
+    <rotation name="Bottom0011_rot" unit="deg" x="0" y="0" z="0"/>
+    <position name="Bottom0012_pos" unit="mm" x="-4.9999999999999964" y="12.000000000000002" z="-0.09999999999999964"/>
+    <rotation name="Bottom0012_rot" unit="deg" x="0" y="0" z="0"/>
+    <position name="Bottom0013_pos" unit="mm" x="1.8e-15" y="28.499999999999986" z="-0.09999999999999964"/>
+    <rotation name="Bottom0013_rot" unit="deg" x="0" y="0" z="0"/>
+    <position name="Bottom0014_pos" unit="mm" x="-7e-15" y="-28.499999999999986" z="-0.09999999999999964"/>
+    <rotation name="Bottom0014_rot" unit="deg" x="0" y="0" z="0"/>
+    <position name="Bottom0015_pos" unit="mm" x="-28.499999999999986" y="3.5e-15" z="-0.09999999999999964"/>
+    <rotation name="Bottom0015_rot" unit="deg" x="0" y="0" z="0"/>
+    <position name="Bottom0016_pos" unit="mm" x="28.499999999999986" y="-3.5e-15" z="-0.09999999999999964"/>
+    <rotation name="Bottom0016_rot" unit="deg" x="0" y="0" z="0"/>
+    <position name="Bottom0017_pos" unit="mm" x="8.0" y="-1e-15" z="-0.09999999999999964"/>
+    <rotation name="Bottom0017_rot" unit="deg" x="0" y="0" z="0"/>
+    <position name="P-Shield1" unit="mm" z="5.0"/>
+    <rotation name="identity" x="0" y="0" z="0"/>
+  </define>
+  <materials>
+    <material name="Quartz" formula="Quartz">
+      <D unit="g/cm3" value="2.64"/>
+      <composite n="1" ref="Si"/>
+      <composite n="2" ref="O"/>
+    </material>
+    <material name="Epoxy" formula="Epoxy">
+      <D unit="g/cm3" value="1.3"/>
+      <composite n="15" ref="C"/>
+      <composite n="44" ref="H"/>
+      <composite n="7" ref="O"/>
+    </material>
+    <material name="FR4" formula="FR4">
+      <D unit="g/cm3" value="1.025"/>
+      <fraction n="0.613" ref="Quartz"/>
+      <fraction n="0.147" ref="Epoxy"/>
+      <fraction n="0.08" ref="Br"/>
+      <fraction n="0.16" ref="O"/>
+    </material>
+    <material name="GAGG" formula="GAGG">
+      <D unit="g/cm3" value="6.63"/>
+      <composite n="3" ref="Gd"/>
+      <composite n="2" ref="Al"/>
+      <composite n="3" ref="Ga"/>
+      <composite n="12" ref="O"/>
+    </material>
+    <material name="D16T" formula="D16T">
+      <D unit="g/cm3" value="2.78"/>
+      <fraction n="0.94" ref="Al"/>
+      <fraction n="0.04" ref="Cu"/>
+      <fraction n="0.015" ref="Mg"/>
+      <fraction n="0.005" ref="Mn"/>
+    </material>
+    <material name="Copper" formula="Copper">
+      <D unit="g/cm3" value="8.96"/>
+      <fraction n="1.0" ref="Cu"/>
+    </material>
+    <material name="WAlloy" formula="WAlloy">
+      <D unit="g/cm3" value="17.1"/>
+      <fraction n="0.92" ref="W"/>
+      <fraction n="0.05" ref="Ni"/>
+      <fraction n="0.03" ref="Cu"/>
+    </material>
+    <material name="Silicon" formula="Silicon">
+      <D unit="g/cm3" value="2.329"/>
+      <fraction n="1.0" ref="Si"/>
+    </material>
+    <material name="StainlessSteel" formula="StainlessSteel">
+      <D unit="g/cm3" value="8.02"/>
+      <fraction n="0.6996" ref="Fe"/>
+      <fraction n="0.0004" ref="C"/>
+      <fraction n="0.01" ref="Mn"/>
+      <fraction n="0.19" ref="Cr"/>
+      <fraction n="0.1" ref="Ni"/>
+    </material>
+    <material name="Aluminium" formula="Aluminium">
+      <D unit="g/cm3" value="2.7"/>
+      <fraction n="1.0" ref="Al"/>
+    </material>
+  </materials>
+  <solids>
+    <box name="WorldBox" x="500.0" y="500.0" z="500.0" lunit="mm"/>
+    <tube name="Bottom0010" rmax="32.49999999999997" z="10.0" startphi="0" deltaphi="360" aunit="deg" lunit="mm"/>
+    <tube name="Bottom0011" rmax="3.2749999999999995" z="10.0" startphi="0" deltaphi="360" aunit="deg" lunit="mm"/>
+    <scaledSolid name="Bottom0011_s">
+      <solidref ref="Bottom0011"/>
+      <scale name="Bottom0011_ss" x="1" y="1" z="1.1"/>
+    </scaledSolid>
+    <subtraction name="Bottom0011_bool">
+      <first ref="Bottom0010"/>
+      <second ref="Bottom0011_s"/>
+      <positionref ref="Bottom0011_pos"/>
+      <rotationref ref="Bottom0011_rot"/>
+    </subtraction>
+    <tube name="Bottom0012" rmax="3.2749999999999995" z="10.0" startphi="0" deltaphi="360" aunit="deg" lunit="mm"/>
+    <scaledSolid name="Bottom0012_s">
+      <solidref ref="Bottom0012"/>
+      <scale name="Bottom0012_ss" x="1" y="1" z="1.1"/>
+    </scaledSolid>
+    <subtraction name="Bottom0012_bool">
+      <first ref="Bottom0011_bool"/>
+      <second ref="Bottom0012_s"/>
+      <positionref ref="Bottom0012_pos"/>
+      <rotationref ref="Bottom0012_rot"/>
+    </subtraction>
+    <tube name="Bottom0013" rmax="1.64999999999999" z="10.0" startphi="0" deltaphi="360" aunit="deg" lunit="mm"/>
+    <scaledSolid name="Bottom0013_s">
+      <solidref ref="Bottom0013"/>
+      <scale name="Bottom0013_ss" x="1" y="1" z="1.1"/>
+    </scaledSolid>
+    <subtraction name="Bottom0013_bool">
+      <first ref="Bottom0012_bool"/>
+      <second ref="Bottom0013_s"/>
+      <positionref ref="Bottom0013_pos"/>
+      <rotationref ref="Bottom0013_rot"/>
+    </subtraction>
+    <tube name="Bottom0014" rmax="1.64999999999999" z="10.0" startphi="0" deltaphi="360" aunit="deg" lunit="mm"/>
+    <scaledSolid name="Bottom0014_s">
+      <solidref ref="Bottom0014"/>
+      <scale name="Bottom0014_ss" x="1" y="1" z="1.1"/>
+    </scaledSolid>
+    <subtraction name="Bottom0014_bool">
+      <first ref="Bottom0013_bool"/>
+      <second ref="Bottom0014_s"/>
+      <positionref ref="Bottom0014_pos"/>
+      <rotationref ref="Bottom0014_rot"/>
+    </subtraction>
+    <tube name="Bottom0015" rmax="1.6499999999999884" z="10.0" startphi="0" deltaphi="360" aunit="deg" lunit="mm"/>
+    <scaledSolid name="Bottom0015_s">
+      <solidref ref="Bottom0015"/>
+      <scale name="Bottom0015_ss" x="1" y="1" z="1.1"/>
+    </scaledSolid>
+    <subtraction name="Bottom0015_bool">
+      <first ref="Bottom0014_bool"/>
+      <second ref="Bottom0015_s"/>
+      <positionref ref="Bottom0015_pos"/>
+      <rotationref ref="Bottom0015_rot"/>
+    </subtraction>
+    <tube name="Bottom0016" rmax="1.6499999999999884" z="10.0" startphi="0" deltaphi="360" aunit="deg" lunit="mm"/>
+    <scaledSolid name="Bottom0016_s">
+      <solidref ref="Bottom0016"/>
+      <scale name="Bottom0016_ss" x="1" y="1" z="1.1"/>
+    </scaledSolid>
+    <subtraction name="Bottom0016_bool">
+      <first ref="Bottom0015_bool"/>
+      <second ref="Bottom0016_s"/>
+      <positionref ref="Bottom0016_pos"/>
+      <rotationref ref="Bottom0016_rot"/>
+    </subtraction>
+    <tube name="Bottom0017" rmax="3.2750000000000004" z="10.0" startphi="0" deltaphi="360" aunit="deg" lunit="mm"/>
+    <scaledSolid name="Bottom0017_s">
+      <solidref ref="Bottom0017"/>
+      <scale name="Bottom0017_ss" x="1" y="1" z="1.1"/>
+    </scaledSolid>
+    <subtraction name="Bottom0017_bool">
+      <first ref="Bottom0016_bool"/>
+      <second ref="Bottom0017_s"/>
+      <positionref ref="Bottom0017_pos"/>
+      <rotationref ref="Bottom0017_rot"/>
+    </subtraction>
+  </solids>
+  <structure>
+    <volume name="Shield">
+      <materialref ref="G4_AMBER"/>
+      <solidref ref="Bottom0017_bool"/>
+      <auxiliary auxtype="Color" auxvalue="#cccccc00"/>
+    </volume>
+    <volume name="worldVOL">
+      <materialref ref="G4_Galactic"/>
+      <solidref ref="WorldBox"/>
+      <physvol name="PV-Shield">
+        <volumeref ref="Shield"/>
+        <positionref ref="P-Shield1"/>
+        <rotationref ref="identity"/>
+      </physvol>
+    </volume>
+  </structure>
+  <setup name="Default" version="1.0">
+    <world ref="worldVOL"/>
+  </setup>
+</gdml>
