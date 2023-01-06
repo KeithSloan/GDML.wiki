@@ -8,15 +8,15 @@
     <rotation name="Bottom0011_rot" unit="deg" x="0" y="0" z="0"/>
     <position name="Bottom0012_pos" unit="mm" x="-4.9999999999999964" y="12.000000000000002" z="-0.09999999999999964"/>
     <rotation name="Bottom0012_rot" unit="deg" x="0" y="0" z="0"/>
-    <position name="Bottom0013_pos" unit="mm" x="1.8e-15" y="28.499999999999986" z="-0.09999999999999964"/>
+    <position name="Bottom0013_pos" unit="mm" x="1.76e-15" y="28.499999999999986" z="-0.09999999999999964"/>
     <rotation name="Bottom0013_rot" unit="deg" x="0" y="0" z="0"/>
-    <position name="Bottom0014_pos" unit="mm" x="-7e-15" y="-28.499999999999986" z="-0.09999999999999964"/>
+    <position name="Bottom0014_pos" unit="mm" x="-6.96e-15" y="-28.499999999999986" z="-0.09999999999999964"/>
     <rotation name="Bottom0014_rot" unit="deg" x="0" y="0" z="0"/>
-    <position name="Bottom0015_pos" unit="mm" x="-28.499999999999986" y="3.5e-15" z="-0.09999999999999964"/>
+    <position name="Bottom0015_pos" unit="mm" x="-28.499999999999986" y="3.49e-15" z="-0.09999999999999964"/>
     <rotation name="Bottom0015_rot" unit="deg" x="0" y="0" z="0"/>
-    <position name="Bottom0016_pos" unit="mm" x="28.499999999999986" y="-3.5e-15" z="-0.09999999999999964"/>
+    <position name="Bottom0016_pos" unit="mm" x="28.499999999999986" y="-3.49e-15" z="-0.09999999999999964"/>
     <rotation name="Bottom0016_rot" unit="deg" x="0" y="0" z="0"/>
-    <position name="Bottom0017_pos" unit="mm" x="8.0" y="-1e-15" z="-0.09999999999999964"/>
+    <position name="Bottom0017_pos" unit="mm" x="8.0" y="-9.8e-16" z="-0.09999999999999964"/>
     <rotation name="Bottom0017_rot" unit="deg" x="0" y="0" z="0"/>
     <position name="P-Shield1" unit="mm" z="5.0"/>
     <rotation name="identity" x="0" y="0" z="0"/>
