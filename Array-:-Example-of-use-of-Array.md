@@ -16,7 +16,7 @@ The following show an example of GDML objects created as an Array in FreeCAD and
 | :---: |
 | <b> Example othogonal and polar array solids </b> |
 
-* [arrayTest-2](https://github.com/KeithSloan/GDML/wiki/wiki_files/arrayTest-2.FCStd "download")
+* [arrayTest-2.FCStd](https://github.com/KeithSloan/GDML/wiki/wiki_files/arrayTest-2.FCStd "download")
 
 
 | ![arrays-2](https://github.com/KeithSloan/GDML/wiki/wiki_images/Path-array.png)|
