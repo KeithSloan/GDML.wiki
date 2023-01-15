@@ -1,1 +1,2 @@
-dddd
+![assemblyTest](https://user-images.githubusercontent.com/2291247/157276871-73782e1f-929c-4f40-a8e6-015c43a2dd38.png)
+* [assemblyTest.FCStd](https://github.com/KeithSloan/GDML/wiki/wiki_files/exampleFiles/assemblyTest.FCStd "download")
