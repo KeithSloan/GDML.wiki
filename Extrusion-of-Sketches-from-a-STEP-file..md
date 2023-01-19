@@ -1,4 +1,6 @@
-Extrusion of Sketches created with FreeCAD [toSketch Workbench](https://github.com/KeithSloan/toSketch) from a STEP file
+Extrusion of Sketches created with FreeCAD [toSketch Workbench](https://github.com/KeithSloan/toSketch) from a STEP file.
+
+Addon workbench - toSketch is used to create sketches from three sections. The three sketches are then extruded and a final object is created by a Boolean Fuse.
 
 ## Downloadable
 ### FreeCAD files
