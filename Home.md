@@ -109,16 +109,13 @@ this may or may not have material definitions, as supplied there are none.
 A Materials Group called Geant4 is created by reading the file Geant4Materials.xml from the Resources directory
 which define all the materials that GEANT4 implicitly defines by default.
 
-When a file is exported the the materials in the geant4 group are ignored as GEANT4 implicitly defines these.
+When a file is exported the default behaviour is to ignore materials in the geant4 groups as GEANT4 implicitly defines these.
 
-If you need the Geant4 materials for use in a none GEANT4 situation, for example ROOT, then one option is to 
+If you need the Geant4 materials for use in a none GEANT4 situation, for example ROOT then you can set the Workbench preference to export used Geant4 materials 
+  
+![GDML Workbench Preferences](https://user-images.githubusercontent.com/2291247/227744424-490e42d4-a17f-4073-a725-248e5acd374c.jpg)
 
-   * Select the geant4 group.
-   * export as an xml file
-   * import the xml file
-
-This should add the materials in the main materials definitions which should be exported in any subsequent
-GDML exports
+Any materials in the non Geant4 Group should be exported.
 
 ### Mesh Operations
 
