@@ -28,4 +28,4 @@ The following show an example of GDML objects created as an Array in FreeCAD and
 | :---: |
 | <b> Example point array solids </b> |
 
-
+![Examples of Array of Parts] (https://github.com/KeithSloan/GDML/wiki/Sample-Array-of-Parts)
