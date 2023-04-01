@@ -170,6 +170,8 @@ In the future other types of arrays will be supported.
 The Array object must be added to a Part under the WorldVolume tree.
 Note that the array object is exported as a **single** multiUnion gdml solid. Thus the objects in the array are considered as part of **one** solid, and hence have **one** material. It is best practice to assign the material to the Array object. If a material is not assigned to the Array object itself, its (sub)objects are scanned recursivley and the material of the first object that does have a material property is selected.
 
+[Examples of Arrays](https://github.com/KeithSloan/GDML/wiki/Array-:-Example-of-use-of-Array)
+
 #### Mirrored Objects
 
 A mirror of a GDML exportable object (including extrusions, revolutions, arrays) can be created and exported; either using the Draft mirror command, or or the provided GDML short cut. At present the mirrored iobjects (both the original object and its mirror image are exported in a gdml <assembly. They both share the original volume and hence will have the same material. Examples are in [Mirror examples](https://github.com/KeithSloan/GDML/wiki/Mirror-:-Examples-of-use-of-Mirror). Note that in FreeCAD when a mirrored object is itself mirrored, one only get an additional mirror of the mirrored object, not additionaly a mirror of the original object.
