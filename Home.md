@@ -172,6 +172,8 @@ Note that the array object is exported as a **single** multiUnion gdml solid. Th
 
 [Examples of Arrays](https://github.com/KeithSloan/GDML/wiki/Array-:-Example-of-use-of-Array)
 
+[Examples of Arrays of Parts](https://github.com/KeithSloan/GDML/wiki/Sample-Array-of-Parts)
+
 #### Mirrored Objects
 
 A mirror of a GDML exportable object (including extrusions, revolutions, arrays) can be created and exported; either using the Draft mirror command, or or the provided GDML short cut. At present the mirrored iobjects (both the original object and its mirror image are exported in a gdml <assembly. They both share the original volume and hence will have the same material. Examples are in [Mirror examples](https://github.com/KeithSloan/GDML/wiki/Mirror-:-Examples-of-use-of-Mirror). Note that in FreeCAD when a mirrored object is itself mirrored, one only get an additional mirror of the mirrored object, not additionaly a mirror of the original object.
