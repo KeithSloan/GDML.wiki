@@ -117,6 +117,27 @@ If you need the Geant4 materials for use in a none GEANT4 situation, for example
 
 Any materials in the non Geant4 Group should be exported.
 
+### User Defined Materials
+
+User define materials can be added to a model by importing a xml file with File | Import.
+
+The file needs to be formatted as follows
+```
+<xml>
+    <materials>
+        ...... ( Can contains Isotopes, Elements, Material definitions )
+    </materials>
+<xml>
+```
+If you have the materials in an existing cdml file then you should be able to
+
+* Import the GDML file.
+* Select the Materials Group
+* File | Export 
+* set a file name and extension of xml
+
+You can then import the exported file into a new model. 
+
 ### Mesh Operations
 
 ## FreeCAD Objects (Non-GDML)
