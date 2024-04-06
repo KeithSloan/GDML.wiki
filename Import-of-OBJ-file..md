@@ -6,3 +6,4 @@
 > * Allocation of GDMLMaterial via Mapping
 > * Can also select a single GDMLMaterial before import and will be applied to all
 > * Colour is currently random ( Provision in Mapping Window }
+* Export and Re-import will currently create a GDMLTessellated Object, rather than a GDMLMesh 
