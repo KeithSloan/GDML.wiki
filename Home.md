@@ -277,7 +277,7 @@ use legacy exporter
 
 ![Export STEP](https://github.com/KeithSloan/GDML/wiki/wiki_images/STEP-Export.png)
 
-#### Validation of imported/exported files
+### Validation of imported/exported files
 
 Although we strive to ensure that the exported gdml files reflect the FreeCAD geometry (and vice versa, on import), both FreeCAD and the GDML Workbench are relatively complicated pieces of software and there can be no absolute guarantee that what is constructed in FreeCAD matches exactly what is exported to gdml. However, we have recently added a set of tools to compare the FreeCAD and geant (gdml) geometries.
 The tools consist of two applications, one that calculates the center of mass and moments of inertia of the FreeCAD geometry and the other does the same for the geant4 geometry read from the gdml file.
@@ -288,7 +288,7 @@ The geant4 application `load_gdml_color` displays a gdml file, and, if an additi
 
 If the outputs for the total volume, center of mass and moments of intertia (from the macro and the geant4 application) match, then almost certainly the geometries are the same in the FreeCad and in the gdml file.
 
-## Doc still in progress ##
+#### Doc still in progress ####
 
 ### Command line utilities
 
