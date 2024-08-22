@@ -286,7 +286,7 @@ The Macro `calCenterOfMass.py`calculates the volume, center of mass, and "moment
 
 The geant4 application `load_gdml_color` displays a gdml file, and, if an additional option `-printCM` is given on the command line, also calculates the volume, center of mass, and "moments of inertia" of the geometry.
 
-If the outputs for the total volume, center of mass and moments of intertia (from the macro and the geant4 application) match, then almost certainly the geometries are the same in the FreeCad and in the gdml file (but see discussion below). If the outputs differ, then it is quite likely that the geometries differ, but there might be cases where the FreeCAD and geant4 calculations differ, so the FreeCAD document and gdml file should be inspected carefully at that point.
+If the outputs for the total volume, center of mass and moments of intertia (from the macro and the geant4 application) match, then almost certainly the geometries are the same in the FreeCAD and in the gdml file (but see discussion below). If the outputs differ, then it is quite likely that the geometries differ, but there might be cases where the FreeCAD and geant4 calculations differ, so the FreeCAD document and gdml file should be inspected carefully at that point.
 
 #### Technical details
 
