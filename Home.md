@@ -300,7 +300,6 @@ Another possible difference between the FreeCAD and geant4 results stems from th
 
 Yet another item to pay attention to is that for large geometries the total volume/center of mass/moment of inertia, might be insensitive to the position/rotation of some small part in the geometry. Both the python script and C++ application produce calculations for each item in the geometry so one might be able to check the results part-by-part. However, there is not a one-to-one correspondance between the FreeCAD and gdml geometry trees, so occasionaly some items might not appear in both, but the totals should include all items.
 
-#### Doc still in progress ####
 
 ### Command line utilities
 
