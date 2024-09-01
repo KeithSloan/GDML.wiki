@@ -391,7 +391,7 @@ in `load_gdml_color` are shown in the following pages:
   * [Examples of Chamfers and
     fillets](https://github.com/KeithSloan/GDML/wiki/Sample_Fillet_and_chamfer)
   
-  * [Example of Loft]((https://github.com/KeithSloan/GDML/wiki/Sample_Loft)
+  * [Example of Loft](https://github.com/KeithSloan/GDML/wiki/Sample_Loft)
 
   * [Example of Sweep](https://github.com/KeithSloan/GDML/wiki/Sample_Sweep)
 
