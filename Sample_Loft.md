@@ -9,7 +9,7 @@ An example screenshot showing a Loft in the FreeCAD document (left) and as displ
 The FreeCAD file can be downloaded from here
 [Loft FC file](https://github.com/KeithSloan/FreeCAD_GDML_Test_Collection/tree/main/test_FC_files/Loft.FCStd)
 
-Note that two sketches in volved in the loft do not have to represent
+Note that the two sketches involved in the loft do not have to represent
 the same shape. In the example above, the first sketch is a
 quadrangle, while the second sketch is a triangle.
 
