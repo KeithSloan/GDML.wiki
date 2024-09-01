@@ -7,7 +7,7 @@ An example screenshot showing a Sweep in the FreeCAD document (left) and as disp
 ![Sweep](https://github.com/KeithSloan/GDML/wiki/wiki_images/Sweep.png)
 
 The FreeCAD file can be downloaded from here
-[Loft FC file](https://github.com/KeithSloan/FreeCAD_GDML_Test_Collection/tree/main/test_FC_files/Sweep.FCStd)
+[Sweep FC file](https://github.com/KeithSloan/FreeCAD_GDML_Test_Collection/tree/main/test_FC_files/Sweep.FCStd)
 
 The Part Sweep requries two sketchs and a path with one end in the
 plane of the first sketch and the other in the plane of the second
