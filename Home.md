@@ -109,9 +109,12 @@ this may or may not have material definitions, as supplied there are none.
 A Materials Group called Geant4 is created by reading the file Geant4Materials.xml from the Resources directory
 which define all the materials that GEANT4 implicitly defines by default.
 
-When a file is exported the default behaviour is to ignore materials in the geant4 groups as GEANT4 implicitly defines these.
+When a file is exported the default behaviour is to ignore materials
+in the geant4 groups as GEANT4 implicitly defines these.
 
-If you need the Geant4 materials for use in a none GEANT4 situation, for example ROOT then you can set the Workbench preference to export used Geant4 materials 
+If you need the Geant4 materials for use in a none GEANT4 situation,
+for example ROOT then you can set the Workbench preference to export
+used Geant4 materials
   
 ![GDML Workbench Preferences](https://user-images.githubusercontent.com/2291247/227744424-490e42d4-a17f-4073-a725-248e5acd374c.jpg)
 
@@ -138,11 +141,83 @@ If you have the materials in an existing cdml file then you should be able to
 
 You can then import the exported file into a new model. 
 
+### Materials adding form
+
+We have recently (August 2024) added the ability to create materials from the GDML Workbench. 
+The form can be accessed from the GDML Menu bar, or the icon [Add material](https://github.com/KeithSloan/GDML/tree/Main/freecad/gdml/Resources/icons/GDML_AddMaterial.svg)
+
+The form can be used to add materials in three ways:
+
+  * Enter a material by giving its chemical forumla<br>
+  ![Material by Compound](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material-by_Compound.png)
+   
+	   The compuound is built by giving the Element symbol followed
+	   immediately by the number of atoms of that element in the
+	   compound. Groups of elements can be present multiple times by
+	   enclosing them in parehtesis '()' followed immediately by the
+	   number of times the group is present. When the Add button is
+	   pressed a new material is added to the matrial group with each
+	   element in the forumla present the total number of deduced times.
+   
+  * Enter a material from a mixture of pre-existing materials<br>
+  ![Material by Mixture](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material-by_Mixture.png)
+  
+	  The material is created by typing a sum of _existing_ materials. The
+	  fractions and the material names _have_ to be separated by at least
+	  one space and there has to be _at least_ two materials in the
+	  sum. Note that the GDML workbench pre-loads Geant4 and NIST
+	  materials, so you do not have to create those. The fractions can be
+	  written normally (0.75) or using the exponential notation (3.2E-05).
+	  
+	  Note that the material name _must_ start with a letter.
+
+	  The material can also be given as a sum of elements. The pre-loaded
+	  Geant4 database already has each element defined as a material (For
+	  example, the element Iron (Fe) also exists in the data base as a
+	  material named G4_Fe. In the form, however, it is sufficent to give the element symbol.
+  
+  * Enter an element by giving its isotopic composition<br>
+  
+  ![Isotopic_Composition](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material-by_isotopic_composition.png)
+  
+	  One can define an element of by giving its isotopic
+	  composition. The isotopic composition can be a single isotope:<br>
+	  13C
+
+	  or a mixture of two of more isotopes:
+	  0.5 12C + 0.4 13C + 0.1 14C
+
+	  Note than the isotopes are written with the number of nucleons
+	  (N) written first, followed immediately by the Chemical symbol
+	  of the element. As in mixtures, there has to be at least one
+	  space between the fractions and the isotope symbol. Also note,
+	  that for both isotopic mixtures and materials mixtures, the
+	  fractions given will be normmalized to 1.0, i.e., the sum of
+	  the fractions typed does not have to be 1.0.
+	  
+	  The program will do two things when an isotopic mixture is
+	  given: (1) create an element from that isotopic composition, and
+	  (2) create a material from the resulting element, using the
+	  density typed in the form.
+  
+Note that the material density should have units mass/volume. The
+acceptable mass units are: kg, g, mg, and the acceptable volume units
+are mm3, cm3, m3 (note _not_ mm^3, cm^3, m^3).
+  
+
+
 ### Mesh Operations
 
 ## FreeCAD Objects (Non-GDML)
-In addition to the GDML solids, the **GDML Workbench** supports the export of a subset of the solids one can create in the **FreeCAD** Parts Workbench. These are documented below. For those shapes not directly supported for export, the recommended way to proceed is to
-take the resulting BREP (Boundary Representation) Shape and then translate it to a **GDML Tessellate**, or use some software like [McCad](https://github.com/inr-kit/McCad-Salome-Binaries) to decompose the BREP Shapes into GDML Objects.
+
+In addition to the GDML solids, the **GDML Workbench** supports the
+export of a subset of the solids one can create in the **FreeCAD**
+Parts Workbench. These are documented below. For those shapes not
+directly supported for export, the recommended way to proceed is to
+take the resulting BREP (Boundary Representation) Shape and then
+translate it to a **GDML Tessellate**, or use some software like
+[McCad](https://github.com/inr-kit/McCad-Salome-Binaries) to decompose
+the BREP Shapes into GDML Objects.
 
 The **GDML Workbench** provides a number of facilities to
 
@@ -157,21 +232,58 @@ The **GDML Workbench** provides a number of facilities to
 ### Part Objects directly exportable to GDML
 #### Extruded Sketches
 
-Shapes created by the **Sketch Workbench** and extruded via the **Part** Extrude command can be exported to GDML. The exrusion must be added to a Part under the worldVol tree. Currently extrusion exports have the following limitations: (1) Arcs/elliptical whose chords are crossed by lines (or other arcs) cannot currently be processed. Arcs/lines that are completely inside or outside other arcs, are supported, though. Examples of Extruded sketches are in [Extruded sketches examples](https://github.com/KeithSloan/GDML/wiki/Extrude--:-Examples-of-Extruded-sketches)
+Shapes created by the **Sketch Workbench** and extruded via the
+**Part** Extrude command can be exported to GDML. The exrusion must be
+added to a Part under the worldVol tree. Currently extrusion exports
+have the following limitations: (1) Arcs/elliptical whose chords are
+crossed by lines (or other arcs) cannot currently be
+processed. Arcs/lines that are completely inside or outside other
+arcs, are supported, though. Examples of Extruded sketches are in
+[Extruded sketches
+examples](https://github.com/KeithSloan/GDML/wiki/Extrude--:-Examples-of-Extruded-sketches)
 
-Technical Notes: extrusions are exported as a sequence of booleans of intrinsic GDML objects. BSplines are discretized as a sequence lines and exported as an <xtru solid. The exported xtru can be made smoother (more points) as follows: select the extrusion object, then select its View property Panel. Right click on the Display Options header and check the 'Show All' check box. This will reveal additional properties that can be set. One of them is 'deviation', which defaults to 0.5 (%). Decrease that nummber to get smoother curves. You may increase it to get coarser curves. **FreeCAD** does not support Deviation values larger than 0.5, but the GDML extruder can use larger values.
+Technical Notes: extrusions are exported as a sequence of booleans of
+intrinsic GDML objects. BSplines are discretized as a sequence lines
+and exported as an <xtru solid. The exported xtru can be made smoother
+(more points) as follows: select the extrusion object, then select its
+View property Panel. Right click on the Display Options header and
+check the 'Show All' check box. This will reveal additional properties
+that can be set. One of them is 'deviation', which defaults to 0.5
+(%). Decrease that nummber to get smoother curves. You may increase it
+to get coarser curves. **FreeCAD** does not support Deviation values
+larger than 0.5, but the GDML extruder can use larger values.
 
-Tests comparing the performance of geant simulations with extuded sketches vs their tesselated versions have shown the extrusions to be 2-5 times faster than their tessellations.
+Tests comparing the performance of geant simulations with extuded
+sketches vs their tesselated versions have shown the extrusions to be
+2-5 times faster than their tessellations.
 
-**Please note** that reimporting an exported GDML will expose the constructed booleans so not look the same as the FreeCAD that was exported.
+**Please note** that reimporting an exported GDML will expose the
+constructed booleans so not look the same as the FreeCAD that was
+exported.
 
 #### Revolved Sketches
 
-Shapes created by the **Sketch Workbench** and revolved via the **Part** Revolve command can be exported to GDML. The revolution must be added to a Part under the worldVol tree. The most recent (2024/08/21) branch of the Workbench allows extrusion and revolves of sketches in any direction from any plane. Revolves around axes other than x/y/z, however, do not resemble FreeCAD revolves. So stick to revolves around the principal axes! The FreeCAD Part revolve allows revolving around an axis away from the origin and this _is_ implmented in the Workbench. Examples of revolved sketches are in [Revolved sketches examples](https://github.com/KeithSloan/GDML/wiki/Revolved-:-Examples-of-Revolved-sketches)
+Shapes created by the **Sketch Workbench** and revolved via the
+**Part** Revolve command can be exported to GDML. The revolution must
+be added to a Part under the worldVol tree. The most recent
+(2024/08/21) branch of the Workbench allows extrusion and revolves of
+sketches in any direction from any plane. Revolves around axes other
+than x/y/z, however, do not resemble FreeCAD revolves. So stick to
+revolves around the principal axes! The FreeCAD Part revolve allows
+revolving around an axis away from the origin and this _is_ implmented
+in the Workbench. Examples of revolved sketches are in [Revolved
+sketches
+examples](https://github.com/KeithSloan/GDML/wiki/Revolved-:-Examples-of-Revolved-sketches)
 
-Technical Note: All curves in a revolved sketch, except circles, are discretized and exproted as <polycone's. Circles are exported as a torus. Booleans of these are used to fully construct the revolved sketch. The smoothness of the discretization can be changed as described above, under **Extruded Sketches**.
+Technical Note: All curves in a revolved sketch, except circles, are
+discretized and exproted as <polycone's. Circles are exported as a
+torus. Booleans of these are used to fully construct the revolved
+sketch. The smoothness of the discretization can be changed as
+described above, under **Extruded Sketches**.
 
-**Please note** that reimporting an exported GDML will expose the constructed booleans so not look the same as the FreeCAD that was exported.
+**Please note** that reimporting an exported GDML will expose the
+constructed booleans so not look the same as the FreeCAD that was
+exported.
 
 #### Arrays of Objects
 
@@ -189,7 +301,13 @@ exported. Currently the following types of arrays are supported:
 In the future other types of arrays will be supported.
 
 The Array object must be added to a Part under the WorldVolume tree.
-Note that the array object is exported as a **single** multiUnion gdml solid. Thus the objects in the array are considered as part of **one** solid, and hence have **one** material. It is best practice to assign the material to the Array object. If a material is not assigned to the Array object itself, its (sub)objects are scanned recursivley and the material of the first object that does have a material property is selected.
+Note that the array object is exported as a **single** multiUnion gdml
+solid. Thus the objects in the array are considered as part of **one**
+solid, and hence have **one** material. It is best practice to assign
+the material to the Array object. If a material is not assigned to the
+Array object itself, its (sub)objects are scanned recursivley and the
+material of the first object that does have a material property is
+selected.
 
 [Examples of Arrays](https://github.com/KeithSloan/GDML/wiki/Array-:-Example-of-use-of-Array)
 
@@ -197,7 +315,16 @@ Note that the array object is exported as a **single** multiUnion gdml solid. Th
 
 #### Mirrored Objects
 
-A mirror of a GDML exportable object (including extrusions, revolutions, arrays) can be created and exported; either using the Draft mirror command, or or the provided GDML short cut. At present the mirrored iobjects (both the original object and its mirror image are exported in a gdml <assembly. They both share the original volume and hence will have the same material. Examples are in [Mirror examples](https://github.com/KeithSloan/GDML/wiki/Mirror-:-Examples-of-use-of-Mirror). Note that in FreeCAD when a mirrored object is itself mirrored, one only get an additional mirror of the mirrored object, not additionaly a mirror of the original object.
+A mirror of a GDML exportable object (including extrusions,
+revolutions, arrays) can be created and exported; either using the
+Draft mirror command, or or the provided GDML short cut. At present
+the mirrored iobjects (both the original object and its mirror image
+are exported in a gdml <assembly. They both share the original volume
+and hence will have the same material. Examples are in [Mirror
+examples](https://github.com/KeithSloan/GDML/wiki/Mirror-:-Examples-of-use-of-Mirror). Note
+that in FreeCAD when a mirrored object is itself mirrored, one only
+get an additional mirror of the mirrored object, not additionaly a
+mirror of the original object.
 
 #### Scaled Objects
 
@@ -282,17 +409,66 @@ use legacy exporter
 Although we strive to ensure that the exported gdml files reflect the FreeCAD geometry (and vice versa, on import), both FreeCAD and the GDML Workbench are relatively complicated pieces of software and there can be no absolute guarantee that what is constructed in FreeCAD matches exactly what is exported to gdml. However, we have recently added a set of tools to compare the FreeCAD and geant (gdml) geometries.
 The tools consist of two applications, one that calculates the center of mass and moments of inertia of the FreeCAD geometry and the other does the same for the geant4 geometry read from the gdml file.
 
-The Macro `calCenterOfMass.py`calculates the volume, center of mass, and "moments of inertia" of the selected App::Part (which ought to be the root, or World Volume). 
+The Macro `calCenterOfMass.py`calculates the volume, center of mass,
+and "moments of inertia" of the selected App::Part (which ought to be
+the root, or World Volume).
 
-The geant4 application `load_gdml_color` displays a gdml file, and, if an additional option `-printCM` is given on the command line, also calculates the volume, center of mass, and "moments of inertia" of the geometry.
+The geant4 application `load_gdml_color` displays a gdml file, and, if
+an additional option `-printCM` is given on the command line, also
+calculates the volume, center of mass, and "moments of inertia" of the
+geometry.
 
-If the outputs for the total volume, center of mass and moments of intertia (from the macro and the geant4 application) match, then almost certainly the geometries are the same in the FreeCAD and in the gdml file (but see discussion below). If the outputs differ, then it is quite likely that the geometries differ, but there might be cases where the FreeCAD and geant4 calculations differ, so the FreeCAD document and gdml file should be inspected carefully at that point.
+If the outputs for the total volume, center of mass and moments of
+intertia (from the macro and the geant4 application) match, then
+almost certainly the geometries are the same in the FreeCAD and in the
+gdml file (but see discussion below). If the outputs differ, then it
+is quite likely that the geometries differ, but there might be cases
+where the FreeCAD and geant4 calculations differ, so the FreeCAD
+document and gdml file should be inspected carefully at that point.
+
+These utilitites are here:\b
+
+![Validation Tools](https://github.com/KeithSloan/FreeCAD_GDML_Test_Collection.git)
 
 #### Technical details
 
-The calculations in both the `calcCenterOfMass.py` macro and `load_gdml_color` application ignore the material of the volume, so, strictly speaking, they do not calculate the "center of mass", but rather the center of geometry. The center of each object is weighed by its volume (rather than mass) in computing the overall "center of mass". The same goes for the computation of the moments of inertia - the material/density is not included. What matters is that the weighing is the same in both the python and C++ computations, so the results ought to be the same if the geomtery is the same. Note that we also, deliberately, do not take into account the placement of solids inside other solids in the computations. So, for example, in computing the total moment of inertia of a mother logical volume box that contains a sphere inside it, the moments of inertia of the box is added to that of the sphere. From a physics standpoint, this is obvioulsy wrong: the moment of inertia of the box should exclude the space occupied by the sphere. But we deliberately ignore that because we want to provide a measure that takes into account the position/orientation of each object. So, in this example, and since we take the density of all objects to be the same, the physically "correct" moment of inertia will not depend on the position of the sphere inside the box, but the "incorrect" sum will, and that is what we are after - a measure of the geometrical distribution of objects in both the FreeCAD and gdml files.
+The calculations in both the `calcCenterOfMass.py` macro and
+`load_gdml_color` application ignore the material of the volume, so,
+strictly speaking, they do not calculate the "center of mass", but
+rather the center of geometry. The center of each object is weighed by
+its volume (rather than mass) in computing the overall "center of
+mass". The same goes for the computation of the moments of inertia -
+the material/density is not included. What matters is that the
+weighing is the same in both the python and C++ computations, so the
+results ought to be the same if the geomtery is the same. Note that we
+also, deliberately, do not take into account the placement of solids
+inside other solids in the computations. So, for example, in computing
+the total moment of inertia of a mother logical volume box that
+contains a sphere inside it, the moments of inertia of the box is
+added to that of the sphere. From a physics standpoint, this is
+obvioulsy wrong: the moment of inertia of the box should exclude the
+space occupied by the sphere. But we deliberately ignore that because
+we want to provide a measure that takes into account the
+position/orientation of each object. So, in this example, and since we
+take the density of all objects to be the same, the physically
+"correct" moment of inertia will not depend on the position of the
+sphere inside the box, but the "incorrect" sum will, and that is what
+we are after - a measure of the geometrical distribution of objects in
+both the FreeCAD and gdml files.
 
-FreeCAD provides a property called `MatrixOfInertia` for most of its shapes. That is the property we use for the moments of inertia. For shapes that do not have the property, we convert the shape to a meshed solid and then use its `MatrixOfInertia` property. The converted solid is _not_ added to the document. Geant4 does not have methods that give the center of mass or the moments of inertia for its solids. Rather than provide analytic expressions for the 20 or so odd solids that Geant4 supports, we use a Monte Carlo simulation for each solid to estimate the center of mass and moments of inertia. By default the number of events for each solid is 1,000,000, but that can be changed by giving a command line argument `-logNsim=[3|4|5|6|7|8]` where the argument is power of 10 of the number of desired simulations for each solid. So `-logNsim=3` will use 10^3=1000 events, etc. 
+FreeCAD provides a property called `MatrixOfInertia` for most of its
+shapes. That is the property we use for the moments of inertia. For
+shapes that do not have the property, we convert the shape to a meshed
+solid and then use its `MatrixOfInertia` property. The converted solid
+is _not_ added to the document. Geant4 does not have methods that give
+the center of mass or the moments of inertia for its solids. Rather
+than provide analytic expressions for the 20 or so odd solids that
+Geant4 supports, we use a Monte Carlo simulation for each solid to
+estimate the center of mass and moments of inertia. By default the
+number of events for each solid is 1,000,000, but that can be changed
+by giving a command line argument `-logNsim=[3|4|5|6|7|8]` where the
+argument is power of 10 of the number of desired simulations for each
+solid. So `-logNsim=3` will use 10^3=1000 events, etc.
 
 The use of Monte Carlo in `load_gdml_color` necessarily limits the accuracy of the calculations on the geant4 side, so keep that in mind when comparing the FreeCAD and geant4 center of mass/ moments of inertia results.
 
