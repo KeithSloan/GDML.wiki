@@ -178,7 +178,7 @@ The form can be used to add materials in three ways:
   
   * Enter an element by giving its isotopic composition
   
-    ![Isotopic_Composition](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material_by_isotopic_composition.png)
+    ![Isotopic_Composition](https://github.com/KeithSloan/GDML/wiki/wiki_images/Element_by_isotopic_composition.png)
 
 
 	One can define an element of by giving its isotopic
