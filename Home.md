@@ -363,7 +363,46 @@ the location of the scaled object (the clone), change **that**
 placement (not the original), or else delete the clone, move the
 original and scale again.
 
- 
+### Automatically Tessellated Objects
+
+The following objects available in the Part Workbench are exported as
+a gdml tessellation solid:
+
+  * Lofts ![Loft](https://github.com/KeithSloan/GDML/wiki/wiki_images/Part_Loft.svg)
+  * Sweeps ![Loft](https://github.com/KeithSloan/GDML/wiki/wiki_images/Part_Sweep.svg)
+  * Chamfer ![Loft](https://github.com/KeithSloan/GDML/wiki/wiki_images/Part_Chamfer.svg)
+  * Fillet ![Loft](https://github.com/KeithSloan/GDML/wiki/wiki_images/Part_Fillet.svg)
+  
+The tessellation of these objects is done automatically, that is, one
+does not have to make explicit use of the GDML Workbench GDMLTessellate command.
+
+In addition, any object that is created in python as a
+Part::FeaturePython is automatically exported as gdml
+tessellation. Examples of these are the objects created by the
+Fasteners Workbench
+[Fasteners](https://wiki.freecad.org/Fasteners_Workbench), the Gears
+Workbench [Gears](https://wiki.freecad.org/FCGear_Workbench), and the
+polyhedra created by the Pyramids and polyhedrons workbench
+[Polyhedra](https://wiki.freecad.org/Pyramids_and_polyhedrons_Workbench).
+
+Examples of the above objects and the view of the exported gdml file
+in `load_gdml_color` are shown in the following pages:
+
+  * [Examples of Chamfers and
+    fillets](https://github.com/KeithSloan/GDML/wiki/Sample_Fillet_and_chamfer)
+  
+  * [Example of Loft]((https://github.com/KeithSloan/GDML/wiki/Sample_Loft)
+
+  * [Example of Sweep](https://github.com/KeithSloan/GDML/wiki/Sample_Sweep)
+
+  * [Examples of nuts and bolts](https://github.com/KeithSloan/GDML/wiki/Nuts_and_bolts)
+
+  * [Examples of Polyhedra](https://github.com/KeithSloan/GDML/wiki/Polyhedra)
+
+  * [Example Gear](https://github.com/KeithSloan/GDML/wiki/Gear)
+
+
+
 ### Exporting GDML files
 
 To export a GDML file, select the root **Part** ( GDML World Volume ) then use the standard FreeCAD export
@@ -407,8 +446,16 @@ use legacy exporter
 
 ### Validation of imported/exported files
 
-Although we strive to ensure that the exported gdml files reflect the FreeCAD geometry (and vice versa, on import), both FreeCAD and the GDML Workbench are relatively complicated pieces of software and there can be no absolute guarantee that what is constructed in FreeCAD matches exactly what is exported to gdml. However, we have recently added a set of tools to compare the FreeCAD and geant (gdml) geometries.
-The tools consist of two applications, one that calculates the center of mass and moments of inertia of the FreeCAD geometry and the other does the same for the geant4 geometry read from the gdml file.
+Although we strive to ensure that the exported gdml files reflect the
+FreeCAD geometry (and vice versa, on import), both FreeCAD and the
+GDML Workbench are relatively complicated pieces of software and there
+can be no absolute guarantee that what is constructed in FreeCAD
+matches exactly what is exported to gdml. However, we have recently
+added a set of tools to compare the FreeCAD and geant (gdml)
+geometries.  The tools consist of two applications, one that
+calculates the center of mass and moments of inertia of the FreeCAD
+geometry and the other does the same for the geant4 geometry read from
+the gdml file.
 
 The Macro `calCenterOfMass.py`calculates the volume, center of mass,
 and "moments of inertia" of the selected App::Part (which ought to be
