@@ -149,18 +149,18 @@ The form can be accessed from the GDML Menu bar, or the icon [Add material](http
 The form can be used to add materials in three ways:
 
   * Enter a material by giving its chemical forumla<br>
-  ![Material by Compound](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material-by_Compound.png)
+  ![Material by Compound](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material_by_Compound.png)
    
-	   The compuound is built by giving the Element symbol followed
+	   The compound is built by giving the Element symbol followed
 	   immediately by the number of atoms of that element in the
 	   compound. Groups of elements can be present multiple times by
-	   enclosing them in parehtesis '()' followed immediately by the
+	   enclosing them in parenthesis '()' followed immediately by the
 	   number of times the group is present. When the Add button is
-	   pressed a new material is added to the matrial group with each
+	   pressed a new material is added to the material group with each
 	   element in the forumla present the total number of deduced times.
    
   * Enter a material from a mixture of pre-existing materials<br>
-  ![Material by Mixture](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material-by_Mixture.png)
+  ![Material by Mixture](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material_by_Mixture.png)
   
 	  The material is created by typing a sum of _existing_ materials. The
 	  fractions and the material names _have_ to be separated by at least
@@ -174,31 +174,32 @@ The form can be used to add materials in three ways:
 	  The material can also be given as a sum of elements. The pre-loaded
 	  Geant4 database already has each element defined as a material (For
 	  example, the element Iron (Fe) also exists in the data base as a
-	  material named G4_Fe. In the form, however, it is sufficent to give the element symbol.
+	  material named G4_Fe. In the form, however, it is sufficient to give the element symbol.
   
-  * Enter an element by giving its isotopic composition<br>
+  * Enter an element by giving its isotopic composition
   
-  ![Isotopic_Composition](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material-by_isotopic_composition.png)
-  
-	  One can define an element of by giving its isotopic
-	  composition. The isotopic composition can be a single isotope:<br>
-	  13C
+    ![Isotopic_Composition](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material_by_isotopic_composition.png)
 
-	  or a mixture of two of more isotopes:
-	  0.5 12C + 0.4 13C + 0.1 14C
 
-	  Note than the isotopes are written with the number of nucleons
-	  (N) written first, followed immediately by the Chemical symbol
-	  of the element. As in mixtures, there has to be at least one
-	  space between the fractions and the isotope symbol. Also note,
-	  that for both isotopic mixtures and materials mixtures, the
-	  fractions given will be normmalized to 1.0, i.e., the sum of
-	  the fractions typed does not have to be 1.0.
-	  
-	  The program will do two things when an isotopic mixture is
-	  given: (1) create an element from that isotopic composition, and
-	  (2) create a material from the resulting element, using the
-	  density typed in the form.
+	One can define an element of by giving its isotopic
+	composition. The isotopic composition can be a single isotope:
+	13C,
+
+	or a mixture of two or more isotopes:
+	0.5 12C + 0.4 13C + 0.1 14C
+
+	Note than the isotopes are written with the number of nucleons (N)
+	written first, followed immediately by the Chemical symbol of the
+	element. As in mixtures, there has to be at least one space
+	between the fractions and the isotope symbol. Also note, that for
+	both isotopic mixtures and materials mixtures, the fractions given
+	will be normmalized to 1.0, i.e., the sum of the fractions typed
+	does not have to be 1.0.
+
+	The program will do two things when an isotopic mixture is
+	given: (1) create an element from that isotopic composition, and
+	(2) create a material from the resulting element, using the
+	density typed in the form.
   
 Note that the material density should have units mass/volume. The
 acceptable mass units are: kg, g, mg, and the acceptable volume units
