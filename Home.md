@@ -148,7 +148,7 @@ The form can be accessed from the GDML Menu bar, or the icon [Add material](http
 
 The form can be used to add materials in three ways:
 
-  * Enter a material by giving its chemical forumla<br>
+  * Enter a material by giving its chemical formula<br>
   ![Material by Compound](https://github.com/KeithSloan/GDML/wiki/wiki_images/Material_by_Compound.png)
    
 	   The compound is built by giving the Element symbol followed
