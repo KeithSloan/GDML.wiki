@@ -15,4 +15,4 @@ The degree of tessellation can be increased or decreased by opening the view win
 
 The images below show the effect of incerasing the Deviation values (left) and decreasing them (right) on the exported gdml file.
 
-![Deviation comparison](https://github.com/KeithSloan/GDML/wiki/wiki_images/tessellation_deviation_comparison)
+![Deviation comparison](https://github.com/KeithSloan/GDML/wiki/wiki_images/tessellation_deviation_comparison.png)
