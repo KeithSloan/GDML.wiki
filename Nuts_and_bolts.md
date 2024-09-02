@@ -23,8 +23,6 @@ The FreeCAD file can be downloaded from here
 [duplicated nuts](https://github.com/KeithSloan/FreeCAD_GDML_Test_Collection/tree/main/test_FC_files/duplicated_nuts.FCStd)
 
 
-The degree of tessellation can be increased or decreased by opening the view window of the Part object:
-![Control Deviation](https://github.com/KeithSloan/GDML/wiki/wiki_images/Control_deviation.png)
 
 #### Technical Note
 
@@ -53,11 +51,11 @@ following tests to decide if a new tessellation should be exported for a Shape:
    
 4. Compute the second moments of vertexes about the three axes:
 
-	$$I_{xx} = \sum_i\; (y_i^2 + z_i^2)$$
+	$$I_{xx} = \sum_i (y_i^2 + z_i^2)$$
 
-	$$I_{yy} = \sum_i\; (x_i^2 + z_i^2)$$
+	$$I_{yy} = \sum_i (x_i^2 + z_i^2)$$
 
-	$$I_{zz} = \sum_i\; (x_i^2 + x_i^2)$$
+	$$I_{zz} = \sum_i (x_i^2 + x_i^2)$$
 
 	If any of the moments differs from the those of all the cached shapes, then a new tessellation is exported.
 	
