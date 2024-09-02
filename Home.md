@@ -401,7 +401,9 @@ in `load_gdml_color` are shown in the following pages:
 
   * [Example Gear](https://github.com/KeithSloan/GDML/wiki/Gear)
 
-
+A short study that examines Geant4 simulation timings with tessellated
+exports vs booleans of intrinsics (GDML) solids can be found
+[here](https://github.com/KeithSloan/GDML/tree/Main/Presentation/Timing_Tests_Booleans_Tessellations/Timing_tests.pdf).
 
 ### Exporting GDML files
 
