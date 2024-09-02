@@ -15,6 +15,3 @@ sketch. Note that two sketches in volved in the sweep do not have to
 represent the same shape. In the example above, the first sketch is a
 quadrangle, while the second sketch is a circle.
 
-The degree of tessellation can be increased or decreased by opening the view window of the Part object:
-![Control Deviation](https://github.com/KeithSloan/GDML/wiki/wiki_images/Control_deviation.png)
-
