@@ -21,3 +21,5 @@ extrusion: 17.35 s
 tessellation: 146 s 
 ````
 
+### Further timing tests
+[Timing Tests](https://github.com/KeithSloan/GDML/tree/Main/Presentation/Timing_Tests_Booleans_Tessellations/Timing_tests.pdf).
