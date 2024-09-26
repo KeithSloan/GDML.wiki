@@ -476,9 +476,19 @@ is quite likely that the geometries differ, but there might be cases
 where the FreeCAD and geant4 calculations differ, so the FreeCAD
 document and gdml file should be inspected carefully at that point.
 
-These utilitites are here:\b
+These utilitites are here:
 
-![Validation Tools](https://github.com/KeithSloan/FreeCAD_GDML_Test_Collection.git)
+[Validation Tools](https://github.com/KeithSloan/FreeCAD_GDML_Test_Collection#readme)
+
+
+[load_gdml_color Source](https://github.com/KeithSloan/FreeCAD_GDML_Test_Collection/tree/main/MH_G4_Example/MH_G01)
+in directory MH_G4_EXample/MH_G01
+
+Macro's
+
+[Calculate Center of Mass](https://github.com/KeithSloan/FreeCAD_GDML_Test_Collection/blob/main/calcCenterOfMass.py)
+
+[COG's for directory of FC files](https://github.com/KeithSloan/FreeCAD_GDML_Test_Collection/blob/main/GDMLCOGcalcDirectory.py)
 
 #### Technical details
 
