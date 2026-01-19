@@ -1,4 +1,4 @@
-## Export to openMC
+## Export to OpenMC
 
 OpenMC ([OpenMC](https://openmc.org/)) is a Monte Carlo program for simulating neutron and photon transport in materials. It has support for simulating nuclear reactors.
 
