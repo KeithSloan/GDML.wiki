@@ -1,6 +1,6 @@
 # Anatomy of a FreeCAD GDML Document
 
-![GDML_doc_image](https://github.com/KeithSloan/GDMLWorkbecnh/main/wiki_images/Anatomy_of_a_GDML_WB_document_0.png)
+![GDML_doc_image](https://github.com/KeithSloan/GDML/wiki/wiki_images/Anatomy_of_a_GDML_WB_document_0.png)
 
 <span style="color:#000000">When the GDML Workbench is selected and File→New is executed\, a  document is created with a set of default Materials\, and with an empty root Part \(worldVol\) which has a box </span>  <span style="color:#000000">\(GDMLBox\_WorldBox\) as the containment solid\.</span>
 
