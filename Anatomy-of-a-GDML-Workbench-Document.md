@@ -1,8 +1,9 @@
 # Anatomy of a FreeCAD GDML Document
 
-![GDML_doc_image](https://github.com/KeithSloan/GDML/wiki/wiki_images/Anatomy_of_a_GDML_WB_document_0.png)
-
 <span style="color:#000000">When the GDML Workbench is selected and File→New is executed\, a  document is created with a set of default Materials\, and with an empty root Part \(worldVol\) which has a box </span>  <span style="color:#000000">\(GDMLBox\_WorldBox\) as the containment solid\.</span>
+
+<img width="1223" height="882" alt="Anatomy_of_a_GDML_WB_document_0" src="https://github.com/user-attachments/assets/b477bdb4-e50f-4be6-a4a3-47d01d506e20" />
+
 
 <span style="color:#000000">The user can then add other Parts to worldVOL; these will usually contain other solids and/or other Parts\.</span>
 
@@ -10,7 +11,9 @@
 
 # GDML Containers: “Logical Volumes”
 
-![](img/Anatomy_of_a_GDML_WB_document_1.png)
+
+<img width="1213" height="870" alt="Anatomy_of_a_GDML_WB_document_1" src="https://github.com/user-attachments/assets/082e2474-ae68-4e5c-9e2d-aef3d4281875" />
+![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_a_GDML_WB_document_1.png)
 
 <span style="color:#000000">There are two types of containment Parts: one that has a containing solid\, as shown in the figure\. The container Part LV\_Box has a containing solid GDMLBox\_Box\. Inside that are two Parts\, each with its own solid\.</span>
 
