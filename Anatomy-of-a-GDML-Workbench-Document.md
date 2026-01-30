@@ -2,8 +2,7 @@
 
 <span style="color:#000000">When the GDML Workbench is selected and File→New is executed\, a  document is created with a set of default Materials\, and with an empty root Part \(worldVol\) which has a box </span>  <span style="color:#000000">\(GDMLBox\_WorldBox\) as the containment solid\.</span>
 
-<img width="1223" height="882" alt="Anatomy_of_a_GDML_WB_document_0" src="https://github.com/user-attachments/assets/b477bdb4-e50f-4be6-a4a3-47d01d506e20" />
-
+![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_WB_doc_0.png)
 
 <span style="color:#000000">The user can then add other Parts to worldVOL; these will usually contain other solids and/or other Parts\.</span>
 
