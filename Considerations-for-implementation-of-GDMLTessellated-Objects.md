@@ -1,3 +1,5 @@
+> **Developer / Technical Note:** This page documents implementation considerations for the GDMLTessellated object type. It is intended for contributors and developers rather than end users.
+
 Requirement
 
 * GDML Tessellated Objects support triangular and Quad Facets

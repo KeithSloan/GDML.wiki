@@ -1,7 +1,7 @@
 
 ### Sample Polyhedra
 
-Polyhedra can be inserted into a document by using the extrenal Pyramids and Polyhedra Workbench 
+Polyhedra can be inserted into a document by using the external Pyramids and Polyhedra Workbench 
 [Polyhedra](https://wiki.freecad.org/Pyramids_and_polyhedrons_Workbench).
 
 The Workbench can be installed, as usual, using the FreeCAD Addon Manager.

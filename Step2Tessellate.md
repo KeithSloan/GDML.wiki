@@ -74,4 +74,4 @@ It is suggested that you check the undelying mesh as follows
 2. Switch to the Mesh Design workbench
 3. Use the tool/icon to analyse and repair a mesh
    - You may have to make several passes depending on the problem
-4. When happy with the mesh use the GDML Workbench icon/tool **Mesh 3 Tess** to convert the mesh back to GDML Tessellated Object
+4. When happy with the mesh use the GDML Workbench icon/tool **Mesh2Tess** to convert the mesh back to GDML Tessellated Object

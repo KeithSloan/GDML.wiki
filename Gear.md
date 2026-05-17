@@ -1,12 +1,12 @@
 
 ### Sample Gear
 
-Polyhedra can be inserted into a document by using the extrenal Gears Workbench
-[Polyhedra](https://wiki.freecad.org/FCGear_Workbench).
+Gears can be inserted into a document by using the external FCGear Workbench
+[FCGear](https://wiki.freecad.org/FCGear_Workbench).
 
 The Workbench can be installed, as usual, using the FreeCAD Addon Manager.
 
-An example screenshot showing an involute gears 
+An example screenshot showing an involute gear 
 as it appears in the FreeCAD document (left) and
 as displayed in the `load_gdml_color` application (right) is shown below.
 

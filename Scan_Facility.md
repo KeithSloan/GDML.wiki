@@ -1,15 +1,8 @@
 ## Scan Facility : Dealing with large GDML files
 
-Currently importing of large GDML files is problematic, it is uncertain if this is because of
+For very large GDML files (such as CERN's Alice.gdml), loading the full geometry at once would take many minutes. The **Scan facility** provides a faster alternative: it loads only the top-level volume names, and individual volumes can then be expanded on demand. This allows you to inspect and work with the parts of the geometry you need without waiting for the entire file to load.
 
-* Bugs in the Workbench
-* Bugs in FreeCAD
-
-There is an intention to profile the Workbench as a means of investigating but to-date this
-<br> has not happened due to lack of time.
-
-To mitigate the problems of loading large GDML files a **Scan facility** has been implemented.
-<br> The following is an attempt to illustrate the the **modus operandi** of using the Scan Facility.
+The following is an attempt to illustrate the **modus operandi** of using the Scan Facility.
 
 With the GDML workbench installed opening a GDML file will cause the following the following
 <br> dialog prompt

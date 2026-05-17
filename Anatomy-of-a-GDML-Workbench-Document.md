@@ -1,78 +1,95 @@
 # Anatomy of a FreeCAD GDML Document
 
-<span style="color:#000000">When the GDML Workbench is selected and File→New is executed\, a  document is created with a set of default Materials\, and with an empty root Part \(worldVol\) which has a box </span>  <span style="color:#000000">\(GDMLBox\_WorldBox\) as the containment solid\.</span>
+When the GDML Workbench is selected and **File → New** is executed, a document is created with a set of default materials and an empty root Part (worldVol) which has a box (GDMLBox_WorldBox) as the containment solid.
 
-![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_0.png)
+![Anatomy 0](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_0.png)
 
-<span style="color:#000000">The user can then add other Parts to worldVOL; these will usually contain other solids and/or other Parts\.</span>
+The user can then add other Parts to worldVol; these will usually contain other solids and/or other Parts.
 
-<span style="color:#000000">In the above figure two Parts are contained in the worldVOL solid\, shieldAssembly and LV\_Box\. </span>
+In the figure above, two Parts are contained in the worldVol: shieldAssembly and LV_Box.
 
-# GDML Containers: “Logical Volumes”
+---
 
-![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_1.png)
+## GDML Containers: Logical Volumes
 
-<span style="color:#000000">There are two types of containment Parts: one that has a containing solid\, as shown in the figure above\. The container Part LV\_Box has a containing solid GDMLBox\_Box\. Inside that are two Parts\, each with its own solid\.</span>
+![Anatomy 1](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_1.png)
 
-<span style="color:#000000">In Geant4 parlance\, this type of container is \(and exported to gdml as\) a Logical Volume\. A logical volume has a solid and a material \(among other properties\)\. More on assigning materials farther below\.</span>
+There are two types of containment Parts. The first type has a containing solid, as shown above. The container Part LV_Box has a containing solid GDMLBox_Box, and inside that are two Parts, each with its own solid.
 
-# GDML Containers: “Assemblies”
+In GEANT4 terms, this is a **Logical Volume** — a volume with a solid and a material.
 
-![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_2.png)
+---
 
-<span style="color:#000000">The other type of Part container is an assembly: an assembly does NOT have a solid that contains other solids\. Rather it has </span>  <span style="color:#000000"> _two or more_ </span>  <span style="color:#000000"> solids\, or Parts\, under it\. Note that this construct is _not_ a FreeCAD property of Part\, but simply a matter of how objects are included under the Part</span>
+## GDML Containers: Assemblies
 
-<span style="color:#000000">In Geant4 parlance\, this type of container is an Assembly \(and exported as such to gdml\)\. The material property is associated with each solid individually\. Note that on export the GDML exporter creates a logical Volume for each of the solids included in the assembly\.</span>
+![Anatomy 2](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_2.png)
 
-# Objects outside the root container
+The second type of Part container is an **Assembly**: it does *not* have a containing solid. Instead it has two or more solids or Parts directly under it. This is not a FreeCAD property of Part — it is simply a matter of how objects are arranged under the Part.
 
-![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_3.png)
+In GEANT4 terms, this is a GDML Assembly. The material property is associated with each solid individually. On export, the GDML exporter creates a logical volume for each solid in the assembly.
 
+---
 
-One can have objects that are _not_ contained in the root container \(worldVOL\) Part\. These will _not_ be exported to gdml \(or to the OpenMC xml files\)\. Note the exporters require the root item to be selected before Export As\.\. is executed\.
+## Objects Outside the Root Container
 
-The document can contain many such items: spreadsheets\, Tech Drawings\, etc\.\.\.
+![Anatomy 3](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_3.png)
 
-# Part placement
+Objects that are *not* contained in the root container (worldVol) will *not* be exported to GDML (or to OpenMC XML files). The exporters require the root item to be selected before **File → Export** is executed.
 
-![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_4.png)
+A document can contain many such items: spreadsheets, technical drawings, reference geometry, etc.
 
-The tree structure of a GDML/FreeCAD document allows all objects inside a containing Part to be placed \(moved/rotated\) together by editing the Placement attribute of the containing Part\.
+---
 
-In the figure above the LV\_Box Part container is placed at x=\-1\.5 mm\, z=\-24\.1 mm </span>  <span style="color:#000000"> _relative_ </span>  <span style="color:#000000"> to its containing Part \(the worldVOL\, in this case\)\. Every item inside the LV\_Box is translated with it\.
+## Part Placement
 
-Note that even though we loosely used the phrase “containing solid” \(for the GDMLBox\_Box solid\)\, moving/rotating that solid  _does not _ move/translate items inside it\. The placement of the contained parts are affected by that of the LV\_Box Part\, not the GDMLBox\_Box solid\.
+![Anatomy 4](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_4.png)
 
-# Solid placement
+The tree structure allows all objects inside a containing Part to be moved and rotated together by editing the Placement attribute of the containing Part.
 
-Solids contained under a Part can be individually placed by editing their Placement attribute\. This placement is relative to the containing Part’s placement\. So in the figure above\, Cube is displaced by 5 mm in the z\-direction relative to the placement of the shieldAssembly Part\. The latter’s placement is relative to the worldVOL Part\.
+In the figure above, the LV_Box Part is placed at x = −1.5 mm, z = −24.1 mm *relative* to its containing Part (worldVol). Every item inside LV_Box moves with it.
 
-![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_5.png)
+Note: moving or rotating the *containing solid* (e.g. GDMLBox_Box) does **not** move the items placed inside it. The placement of contained parts is governed by the parent Part's placement, not the solid's.
 
-# Material Property
+---
 
-![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_6.png)
+## Solid Placement
 
-Solids created from GDML solids icons get a default material assigned to them\. The material is shown in the Data properties panel\. You can change the material using the drop down list when you click on the material property\. But the more convenient way to use the Set Material button as shown on the figure below\.
+Solids inside a Part can be individually placed by editing their Placement attribute. This placement is relative to the containing Part's placement.
 
+![Anatomy 5](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_5.png)
 
-![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_7.png)
+In the figure above, Cube is displaced by 5 mm in the z-direction relative to the placement of the shieldAssembly Part. The shieldAssembly's placement is in turn relative to worldVol.
 
-Clicking on the Set Material Button pops out a form from which the material can be selected\. The materials are arranged in groups; the group can be selected from a drop down menu\. The material name can also be searched for in the edit line panel\. If one starts typing the name\, a list of names that start with the letters so far typed will appear\. For the time being\, the form only looks for names with the same starting letters typed\. Be aware that Geant4 materials start with G4\_\.
+---
 
-# None Geant4 Solids
+## Material Property
 
-![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_8.png)
+![Anatomy 6](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_6.png)
 
-One can also add Solids that are not standard Geant4 Solids\. Most of these will be exported to their Geant4 equivalent\, or tessellated into a Geant4 Tessellation\. The figure above shows a cone that was created in the Part Workbench\. In order for the solid to be exported it has to be dragged under some other Part that is under the WorldVOL tree\. Such solids will not have a material property to begin with\. For those one must use the Set Materials button to assign a material property\.
+Solids created from GDML solid icons get a default material assigned automatically. The material is shown in the Data properties panel and can be changed from the dropdown list — but the more convenient method is to use the **Set Material** button shown below.
 
-Other pages on the Wiki pages describe the variety of ways in which solids can be added\. These include extrusions\, revolves\, arrays of various types\, Sweeps\, Lofts\, and many other solids that can be created under the different Workbenches \(Gears\, Fasteners\, Polyhedra\.\.\.\)
+![Anatomy 7](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_7.png)
 
-# Creating New Materials
+Clicking **Set Material** opens a form from which a material can be selected. Materials are arranged in groups selectable from a dropdown menu. The name can also be searched by typing in the filter field — names matching the typed prefix will appear. Note that GEANT4 material names begin with `G4_`.
 
-![](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_9.png)
+---
 
-Once can create new materials by clicking the Create Material Button\. The Material can be a chemical formula \(H2O\)\, a mixture of already created materials \(0\.5 G4\_DNA\_A \+ 0\.5 G4\_DNA\_B\)\, an element as a mixture of Isotopes \(0\.20 235U \+ 0\.80 238U\)\, for creating enriched Uranium \(note that the mass number comes first\)\.
+## Non-GEANT4 Solids
 
+![Anatomy 8](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_8.png)
 
+Solids that are not standard GEANT4 solids can also be added. Most will be exported as their GEANT4 equivalent or tessellated into a GDML tessellation. The figure above shows a cone created in the Part Workbench. To be exported, it must be dragged under a Part that is within the WorldVol tree. Such solids will not have a material property initially — use **Set Material** to assign one.
 
+Other wiki pages describe the many ways solids can be added: extrusions, revolves, arrays, sweeps, lofts, and solids from other workbenches (Gears, Fasteners, Pyramids & Polyhedra, etc.).
+
+---
+
+## Creating New Materials
+
+![Anatomy 9](https://github.com/KeithSloan/GDML/blob/Main/wiki_images/Anatomy_of_GDML_doc_9.png)
+
+New materials can be created by clicking the **Create Material** button. Three modes are available:
+
+- **Chemical formula** — e.g. `H2O` or `(CH2)3` — groups in parentheses can be repeated
+- **Mixture** — e.g. `0.5 G4_DNA_A + 0.5 G4_DNA_B` — fractions are normalised to 1.0 automatically
+- **Isotopic composition** — e.g. `0.20 235U + 0.80 238U` — creates both an element and a material; note the mass number comes first (e.g. `235U`, not `U235`)
