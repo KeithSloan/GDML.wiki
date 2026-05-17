@@ -245,9 +245,9 @@ When exporting STEP files that include GDML objects, set the FreeCAD STEP export
 
 ---
 
-## Export to OpenMC
+## Export to OpenMC ⚠️ Alpha
 
-The workbench can export a FreeCAD GDML document to the geometry and materials XML files used by [OpenMC](https://openmc.org). See [Export to OpenMC](https://github.com/KeithSloan/GDML/wiki/Export-to-OpenMC) for full details.
+The workbench can export a FreeCAD GDML document to the geometry and materials XML files used by [OpenMC](https://openmc.org). **This feature is alpha — test all exported geometry carefully before use in simulation.** See [Export to OpenMC](https://github.com/KeithSloan/GDML/wiki/Export-to-OpenMC) for full details.
 
 ---
 

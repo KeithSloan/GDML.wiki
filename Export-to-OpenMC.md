@@ -1,9 +1,14 @@
 ## Export to OpenMC
 
-OpenMC ([OpenMC](https://openmc.org/)) is a Monte Carlo program for simulating neutron and photon transport in materials. It has support for simulating nuclear reactors.
+> ⚠️ **ALPHA — This feature is under active development and is not yet stable.**
+>
+> The OpenMC export is an early alpha release. It has been tested on a limited set of geometries and materials. You **will** encounter cases where the export produces incorrect or incomplete results. Please test any exported geometry carefully in OpenMC before using it for simulation, and report any issues on the [GDML Workbench issue tracker](https://github.com/KeithSloan/GDML/issues).
+>
+> The interface, file format, and behaviour may change in future releases without notice.
 
+[OpenMC](https://openmc.org/) is an open-source Monte Carlo program for simulating neutron and photon transport. It is widely used in nuclear engineering and reactor physics, and is an increasingly popular alternative to GEANT4 for users who work primarily in the neutron transport domain.
 
-The GDML Workbench can now export a GDML FreeCAD document to the materials and geometry xml files that are read by openMC.
+The GDML Workbench can export a FreeCAD GDML document to the geometry and materials XML files read by OpenMC.
 
 To export the geometry and materials to the xml files needed by openMC select the OpenMC (.xml) format when exporting the root volume:
 
